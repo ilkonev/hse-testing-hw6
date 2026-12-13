@@ -1,0 +1,14 @@
+# These public response instances are retained for downstream callers.
+OperationResponse.ACCOUNT_MANAGER_RESPONSE
+OperationResponse.NO_USER_INCORRECT_PASSWORD_RESPONSE
+OperationResponse.UNDEFINED_ERROR_RESPONSE
+OperationResponse.SUCCEED_RESPONSE
+OperationResponse.NO_MONEY_RESPONSE
+OperationResponse.ENCODING_ERROR_RESPONSE
+OperationResponse.ALREADY_INITIATED_RESPONSE
+OperationResponse.NULL_ARGUMENT_EXCEPTION
+
+# These public API methods are implemented or exercised outside the src-only scan.
+Client
+IAuthorizationSource.ping
+ApiClient.ping
